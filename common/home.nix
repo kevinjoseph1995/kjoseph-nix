@@ -219,12 +219,14 @@
     enable = true;
     settings = {
       default_shell = "fish";
+      theme = "gruvbox-dark";
     };
   };
 
   programs.ghostty = {
     enable = true;
     settings = {
+      theme = "Gruvbox Dark";
       shell-integration-features = "ssh-terminfo,ssh-env";
       copy-on-select = "clipboard";
       keybind = [

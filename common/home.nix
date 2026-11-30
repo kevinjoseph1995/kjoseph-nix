@@ -7,6 +7,8 @@
 }:
 
 {
+  imports = [ inputs.rex.homeManagerModules.default ];
+
   # ===== USER & HOME =====
   # Home Manager needs a bit of information about you and the paths it should manage.
   home.username = "kevin";
@@ -39,6 +41,7 @@
     pkgs.zoom-us
     pkgs.vlc
     pkgs.obsidian
+    pkgs.ladybird
   ];
 
   # ===== FILES (DOTFILES) =====
@@ -67,6 +70,9 @@
   # ===== PROGRAMS =====
   # Let Home Manager install and manage itself.
   programs.home-manager.enable = true;
+
+  # Rex personal server (systemd user service); also enables programs.rex.
+  services.rex.enable = true;
 
   programs.helix = {
     enable = true;

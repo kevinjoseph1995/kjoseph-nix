@@ -198,6 +198,12 @@
 
   programs.fzf.enable = true;
 
+  # Auto-load per-directory environments (.envrc), with cached `use flake`.
+  programs.direnv = {
+    enable = true;
+    nix-direnv.enable = true;
+  };
+
   programs.git = {
     enable = true;
     settings = {

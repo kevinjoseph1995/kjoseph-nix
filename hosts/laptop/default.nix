@@ -11,6 +11,12 @@
     ../../common/configuration.nix
   ];
 
+  # Expose the Rex server on the tailnet as its own node.
+  home-manager.users.kevin.services.rex.tailscale = {
+    enable = true;
+    hostname = "rex-laptop";
+  };
+
   # External Samsung T7 SSD over USB
   fileSystems."/mnt/t7" = {
     device = "/dev/disk/by-uuid/ab9a7c20-ab48-43c6-9f57-1f63ad65e9ca";

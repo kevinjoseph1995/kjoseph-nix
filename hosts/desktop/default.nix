@@ -11,12 +11,6 @@
     ../../common/configuration.nix
   ];
 
-  # Expose the Rex server on the tailnet as its own node.
-  home-manager.users.kevin.services.rex.tailscale = {
-    enable = true;
-    hostname = "rex-desktop";
-  };
-
   # ===== NVIDIA Configuration =====
   services.xserver.videoDrivers = [ "nvidia" ];
   hardware.nvidia = {

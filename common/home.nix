@@ -73,6 +73,8 @@
 
   # Rex personal server (systemd user service); also enables programs.rex.
   services.rex.enable = true;
+  # Also listen on the host tailscaled (headscale) tailnet address; Tailscale identifies callers.
+  services.rex.extraListen = [ "tailnet://:7297" ];
 
   programs.helix = {
     enable = true;

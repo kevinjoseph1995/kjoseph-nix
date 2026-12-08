@@ -179,6 +179,8 @@
     # without it, traffic falls back to relaying through Tailscale's DERP servers.
     openFirewall = true;
   };
+  # Rex server, reachable only over the tailnet interface.
+  networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 7297 ];
   # udev rules from probe-rs: give the logged-in user access to debug probes
   # (e.g. the micro:bit's CMSIS-DAP) without needing root.
   services.udev.packages = [ pkgs.probe-rs-tools ];

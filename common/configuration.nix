@@ -112,6 +112,7 @@
   users.users.kevin = {
     isNormalUser = true;
     description = "Kevin Joseph";
+    linger = true; # start user services (e.g. rex) at boot, without a login
     extraGroups = [
       "networkmanager"
       "wheel"

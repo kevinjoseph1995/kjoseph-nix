@@ -241,6 +241,7 @@
     enable = true;
     settings = {
       theme = "Gruvbox Dark";
+      font-family = "JetBrains Mono";
       shell-integration-features = "ssh-terminfo,ssh-env";
       copy-on-select = "clipboard";
       keybind = [

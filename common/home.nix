@@ -41,7 +41,7 @@
     pkgs.zoom-us
     pkgs.vlc
     pkgs.obsidian
-    pkgs.ladybird
+    pkgs.discord
   ];
 
   # ===== FILES (DOTFILES) =====

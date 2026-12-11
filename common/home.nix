@@ -246,6 +246,12 @@
       copy-on-select = "clipboard";
       keybind = [
         "ctrl+shift+alt+v=paste_from_selection"
+        "ctrl+shift+s=new_split:right"
+        "ctrl+shift+d=new_split:down"
+        "alt+left=goto_split:left"
+        "alt+right=goto_split:right"
+        "alt+up=goto_split:up"
+        "alt+down=goto_split:down"
       ];
     };
   };

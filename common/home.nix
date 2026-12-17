@@ -75,6 +75,8 @@
   services.rex.enable = true;
   # Also listen on the host tailscaled (headscale) tailnet address; Tailscale identifies callers.
   services.rex.extraListen = [ "tailnet://:7297" ];
+  # ssh guard is added to the self-managed ~/.ssh/config via `rex terminfo setup`.
+  programs.rex.sshGuard = false;
 
   programs.helix = {
     enable = true;

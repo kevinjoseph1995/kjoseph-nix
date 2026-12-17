@@ -262,7 +262,6 @@
     profiles.default = {
       extensions = with pkgs.vscode-extensions; [
         eamodio.gitlens
-        github.copilot
         llvm-vs-code-extensions.vscode-clangd
       ];
     };
